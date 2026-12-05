@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Project-Register</title>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="../Multimedia/new_cn_logo.svg"/></a>
+        <h2>Create an Account</h2>
+    </header>
+    <nav>
+        <a href="index.html" class="current Page">Home</a>&nbsp;&nabla;
+        <a href="courses.html" class="current Page">Courses</a>&nbsp;&nabla;
+        <a href="contact.html" class="current Page">Contact Us</a>&nbsp;&nabla;
+        <a href="admin.html" class="current Page">Admin</a>&nbsp;&nabla;
+    </nav>
+
+    <section id="registration-info">
+         <form action="#" method="post">
+            <br>
+            <fieldset>
+                <legend>Personal Information</legend><br>
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" required placeholder="Enter Full Name"><br><br>
+
+                <label for="username">Username</label>
+                <input type="text" id="username" name="username" required placeholder="Enter Username"><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="123@gmaol.com"><br><br>
+                
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required placeholder="Enter Password"><br><br>
+                
+                <label for="usertype">User type:</label>
+                <select id="usertype" name="usertype" required>
+                    <option value="" disabled selected>Select user type</option>
+                    <option value="student">Student</option>
+                    <option value="Instructor">Instructor</option>
+                </select><br><br>
+
+                <label for="course">Select Course</label>
+                 <select id="course" name="course" required>
+                    <option value="course1">Course 1 - Web Development</option>
+                    <option value="course2">Course 2 - Data Science</option>
+                    <option value="course3">Course 3 - Digital Marketing</option>
+                    <option value="course4">Course 4 - Android Development</option>
+                 </select><br><br>
+
+                 <button type="submit">Register</button>
+                
+            </fieldset>
+        </form>
+    </section>
+    
+</body>
+</html>

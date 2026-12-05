@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Project-Contact</title>
+</head>
+<body>
+    <header>   
+    <a href="index.html"><img src="../Multimedia/new_cn_logo.svg"></a>
+    </header>
+    <hr>
+    <nav>
+        <a href="index.html" class="current Page">Home</a>&nbsp;&nabla;
+        <a href="courses.html" class="current Page">Courses</a>&nbsp;&nabla;
+        <a href="contact.html" class="current Page">Contact Us</a>&nbsp;&nabla;
+        <a href="admin.html" class="current Page">Admin</a>&nbsp;&nabla;
+    </nav>
+
+    <section id="contact-info">
+    <h2>Contact Details</h2>
+    <p>
+        For inquires, you can reach us via email or phone:
+    </p>
+    <p>
+        Email:
+        <a href="mailto:contact@codingninjas.com">contact@codingninjas.com</a>
+    </p>
+    <p>
+        Phone:
+        <a href="tel:1800-123-3598">1800-123-3598</a>
+    </p>
+    </section>
+    <hr>
+
+    <section id="map">
+        <h2>Location Map</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224569.1169071256!2d76.82526933869343!3d28.422501875494618!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d03d1c62ba76b%3A0xec4dbad7537d963b!2sCoding%20Ninjas!5e0!3m2!1sen!2sin!4v1758117907086!5m2!1sen!2sin" 
+        width="600" 
+        height="450" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+    </section>
+    <hr>
+
+    <section id="feedback-form">
+        <form action="#" method="post">
+            <br>
+            <fieldset>
+                <legend><b>Feedback Form</b></legend>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your name"><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required placeholder="123@gmail.com"><br><br>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required placeholder="Subject"><br><br>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required placeholder="You can ask your doubt here"></textarea><br><br>
+
+                <input type="submit" value="submit"/>
+            </fieldset>
+        </form>
+    </section>
+</body>
+</html>

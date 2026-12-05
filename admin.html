@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Project-Admin</title>
+</head>
+<body>
+    <header>
+        <a href="index.html"><img src="../Multimedia/new_cn_logo.svg"></a>
+        <h1>Admin Dashboard</h1>
+    </header>
+    <hr>
+    <nav>
+        <a href="index.html" class="current Page">Home</a>&nbsp;&nabla;
+        <a href="courses.html" class="current Page">Courses</a>&nbsp;&nabla;
+        <a href="contact.html" class="current Page">Contact Us</a>&nbsp;&nabla;
+        <a href="admin.html" class="current Page">Admin</a>&nbsp;&nabla;
+    </nav>
+
+    <section id="admin-info">
+        <h2>Enrollment List</h2>
+
+        <div class="table-container">
+        <table border="1">
+            <p id="table-description">
+                This table lists all current user enrollments, including their personal information, and the courses they have signed up for. 
+                The "User ID" column is a unique identifier, and courses are grouped by user.
+            </p>
+            <caption aria-describedby="table-description">
+                List of user Enrollments
+            </caption>
+            <thead style="background-color:brown;">
+                <tr>
+                    <th rowspan="2">User ID</th>
+                    <th rowspan="2">Full Name</th>
+                    <th rowspan="2">Email</th>
+                    <th colspan="2">Enrolled Courses</th>
+                </tr>
+                <tr>
+                    <th>Course ID</th>
+                    <th>Course Title</th>
+                </tr>
+            </thead>
+            <tbody style="background-color:slateblue;">
+                <tr>
+                    <td rowspan="3">1</td>
+                    <td rowspan="3">Aman</td>
+                    <td rowspan="3">Aman123@gmail.com</td>
+                    <td>101</td>
+                    <td>Web Development</td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Data Science</td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Digital Marketing</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Rahul Khan</td>
+                    <td>rahulkhan22@gmail.com</td>
+                    <td>101</td>
+                    <td>Web Development</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Karan</td>
+                    <td>karan09@gmail.com</td>
+                    <td>104</td>
+                    <td>MObile App Development</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Alice Williams</td>
+                    <td>alicewilliam@gmail.com</td>
+                    <td>105</td>
+                    <td>Machine Learning Fundamentals</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Will Smith</td>
+                    <td>willsmith@gmail.com</td>
+                    <td>106</td>
+                    <td>Android Development</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Samay Raina</td>
+                    <td>samayraina@gmail.com</td>
+                    <td>107</td>
+                    <td>Node Js</td>
+                </tr>
+
+                <tr>
+                    <td>7</td>
+                    <td>Akash Gupta</td>
+                    <td>akashgupta@gmail.com</td>
+                    <td>108</td>
+                    <td>React Js</td>
+                </tr>
+            </tbody>
+
+            <tfoot style="background-color: steelblue;">
+                <tr>
+                    <td colspan="5">Total Enrollment:7</td>
+                </tr>
+            </tfoot>
+        </table>
+        </div>
+    </section>
+</body>
+</html>
